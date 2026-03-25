@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@theme {
+  /* ── Surface ─────────────────────────────────────────── */
+  --color-background:                 #f3f7fb;
+  --color-surface:                    #f3f7fb;
+  --color-surface-bright:             #f3f7fb;
+  --color-surface-dim:                #ced5db;
+  --color-surface-variant:            #d7dee3;
+  --color-surface-tint:               #00618c;
+  --color-surface-container-lowest:   #ffffff;
+  --color-surface-container-low:      #ecf1f6;
+  --color-surface-container:          #e3e9ee;
+  --color-surface-container-high:     #dde3e8;
+  --color-surface-container-highest:  #d7dee3;
+  --color-inverse-surface:            #0a0f12;
+
+  /* ── Primary ─────────────────────────────────────────── */
+  --color-primary:                    #00618c;
+  --color-primary-dim:                #00557b;
+  --color-primary-fixed:              #00b3fe;
+  --color-primary-fixed-dim:          #00a5ea;
+  --color-primary-container:          #00b3fe;
+  --color-inverse-primary:            #00b3fe;
+  --color-on-primary:                 #e9f4ff;
+  --color-on-primary-fixed:           #000d18;
+  --color-on-primary-fixed-variant:   #003751;
+  --color-on-primary-container:       #002d44;
+
+  /* ── Secondary ───────────────────────────────────────── */
+  --color-secondary:                  #005ca8;
+  --color-secondary-dim:              #005093;
+  --color-secondary-fixed:            #b8d3ff;
+  --color-secondary-fixed-dim:        #9fc6ff;
+  --color-secondary-container:        #b8d3ff;
+  --color-on-secondary:               #eef3ff;
+  --color-on-secondary-fixed:         #003564;
+  --color-on-secondary-fixed-variant: #005195;
+  --color-on-secondary-container:     #004885;
+
+  /* ── Tertiary ────────────────────────────────────────── */
+  --color-tertiary:                   #3854b7;
+  --color-tertiary-dim:               #2a47ab;
+  --color-tertiary-fixed:             #99acff;
+  --color-tertiary-fixed-dim:         #869eff;
+  --color-tertiary-container:         #99acff;
+  --color-on-tertiary:                #f2f1ff;
+  --color-on-tertiary-fixed:          #00114a;
+  --color-on-tertiary-fixed-variant:  #072e94;
+  --color-on-tertiary-container:      #002584;
+
+  /* ── Error ───────────────────────────────────────────── */
+  --color-error:                      #b31b25;
+  --color-error-dim:                  #9f0519;
+  --color-error-container:            #fb5151;
+  --color-on-error:                   #ffefee;
+  --color-on-error-container:         #570008;
+
+  /* ── On-colors / Outline ─────────────────────────────── */
+  --color-on-background:              #2a2f32;
+  --color-on-surface:                 #2a2f32;
+  --color-on-surface-variant:         #575c60;
+  --color-inverse-on-surface:         #999da1;
+  --color-outline:                    #73777b;
+  --color-outline-variant:            #a9aeb1;
+
+  /* ── Typography ──────────────────────────────────────── */
+  --font-headline: 'Plus Jakarta Sans', sans-serif;
+  --font-body:     'Plus Jakarta Sans', sans-serif;
+  --font-label:    'Plus Jakarta Sans', sans-serif;
+
+  /* ── Border Radius ───────────────────────────────────── */
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg:      0.5rem;
+  --radius-xl:      0.75rem;
+  --radius-full:    9999px;
+}
+
+/* ── Base ────────────────────────────────────────────────── */
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+}
+
+/* ── Custom Utilities ────────────────────────────────────── */
+.atmospheric-blur {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.blue-ciel-gradient {
+  background: linear-gradient(135deg, #00618c 0%, #00b3fe 100%);
+}
